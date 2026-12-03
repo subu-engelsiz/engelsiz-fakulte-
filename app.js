@@ -1,0 +1,1 @@
+document.addEventListener('play', e=>{if(e.target instanceof HTMLMediaElement){document.querySelectorAll('audio').forEach(a=>{if(a!==e.target)a.pause()})}},true);

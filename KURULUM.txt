@@ -1,0 +1,5 @@
+ENGELSİZ FAKÜLTE – YAYINLAMA DOSYALARI
+
+Bu dosyalar statik bir site oluşturur. index.html, diğer HTML dosyaları, style.css, app.js, .nojekyll ve sesler klasörünün tamamını aynı kök dizine yükleyin. GitHub Pages üzerinde ana dalın kök dizininden yayınlayabilirsiniz. Her bir .html sayfasının nihai adresini, site yayına alındıktan sonra QR kod üretiminde kullanın.
+
+UYARI: Site doğrulama öncesi taslaktır. Yayınlamadan önce yön tariflerini, erişilebilir güzergâhları, seslendirmelerin metinlerle uyumunu ve gerekli kurum izinlerini kontrol edin. QR kodlar tek başına görme engelli kişilere erişim sağlamaz; kabartmalı işaretler ve gerektiğinde NFC ile desteklenmelidir.
